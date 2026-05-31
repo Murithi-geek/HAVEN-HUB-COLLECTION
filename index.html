@@ -1,0 +1,1076 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>HAVEN HUB COLLECTION | Elegant Beddings & Apparel</title>
+  <meta name="description" content="Discover luxurious beddings, dresses, tops & jeans. Minimalist elegance with dusty rose palette.">
+  <!-- Google Fonts & Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #FFFCF9;
+      color: #2D2A24;
+      scroll-behavior: smooth;
+    }
+
+    /* Color palette: PRIMARY = DUSTY ROSE, SECONDARY = SAGE, ACCENT = TERRACOTTA */
+    :root {
+      --dusty-rose: #D6B0B0;
+      --sage: #A5B89C;
+      --terracotta: #D17A5C;
+      --dark-charcoal: #2E2A28;
+      --light-mist: #F9F6F0;
+      --shadow-sm: 0 12px 28px rgba(0, 0, 0, 0.05), 0 2px 4px rgba(0, 0, 0, 0.02);
+      --shadow-hover: 0 24px 48px -12px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Typography & base */
+    h1, h2, h3, h4 {
+      font-weight: 500;
+      letter-spacing: -0.01em;
+    }
+
+    .container {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* Header & Nav */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 32px;
+      background: rgba(255, 252, 249, 0.92);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(209, 122, 92, 0.2);
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .logo {
+      font-size: 1.7rem;
+      font-weight: 600;
+      background: linear-gradient(135deg, #C56A4E 0%, var(--sage) 80%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      letter-spacing: -0.02em;
+      transition: transform 0.2s ease;
+      cursor: default;
+    }
+
+    .logo:hover {
+      transform: scale(1.02);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #3A3630;
+      transition: color 0.2s;
+      font-size: 1rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--terracotta);
+    }
+
+    .cart-icon-wrapper {
+      position: relative;
+      cursor: pointer;
+      font-size: 1.5rem;
+      color: #3A3630;
+      transition: color 0.2s;
+    }
+
+    .cart-icon-wrapper:hover {
+      color: var(--terracotta);
+    }
+
+    .cart-count {
+      position: absolute;
+      top: -10px;
+      right: -12px;
+      background: var(--terracotta);
+      color: white;
+      font-size: 0.7rem;
+      font-weight: 600;
+      border-radius: 40px;
+      padding: 0px 6px;
+      min-width: 20px;
+      text-align: center;
+      line-height: 1.4;
+    }
+
+    /* Hero section with new tagline order */
+    .hero-minimal {
+      text-align: center;
+      padding: 60px 24px 40px;
+      background: linear-gradient(to bottom, #FFF8F5, transparent);
+    }
+
+    .brand-name {
+      font-size: 2.2rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      background: linear-gradient(120deg, #C56A4E, var(--sage));
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 12px;
+    }
+
+    .elegance-tagline {
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: #8B7A6B;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+
+    .hero-tagline {
+      font-size: 1.8rem;
+      font-weight: 400;
+      color: #4B453E;
+    }
+
+    .hero-minimal p {
+      color: #6B6258;
+      margin-top: 12px;
+      max-width: 560px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Filter bar - responsive */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin: 32px 0 20px;
+    }
+
+    .filter-btn {
+      background: transparent;
+      border: 1px solid #E1D9D2;
+      padding: 8px 20px;
+      border-radius: 60px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+      color: #4B453E;
+      font-size: 0.9rem;
+    }
+
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--sage);
+      border-color: var(--sage);
+      color: white;
+    }
+
+    .subcategory-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 12px 0 24px;
+    }
+
+    .subcat-btn {
+      background: #F7F2EE;
+      border: none;
+      padding: 6px 18px;
+      border-radius: 40px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: 0.2s;
+      color: #5C554B;
+    }
+
+    .subcat-btn.active-sub {
+      background: var(--terracotta);
+      color: white;
+    }
+
+    .sort-select {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 28px;
+    }
+
+    .sort-select select {
+      background: white;
+      border: 1px solid #EADDD3;
+      padding: 10px 16px;
+      border-radius: 40px;
+      font-family: inherit;
+      font-weight: 500;
+      cursor: pointer;
+      outline: none;
+    }
+
+    /* Product Grid - fully responsive */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 32px;
+      margin: 20px 0 60px;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 28px;
+      overflow: hidden;
+      transition: all 0.3s cubic-bezier(0.2, 0, 0, 1);
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #f1eae4;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .product-img {
+      width: 100%;
+      aspect-ratio: 1 / 1.2;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .product-card:hover .product-img {
+      transform: scale(1.02);
+    }
+
+    .product-info {
+      padding: 18px 16px 20px;
+    }
+
+    .product-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .product-price {
+      color: var(--terracotta);
+      font-weight: 700;
+      font-size: 1.2rem;
+      margin: 8px 0;
+    }
+
+    .color-options {
+      display: flex;
+      gap: 8px;
+      margin: 12px 0 10px;
+      flex-wrap: wrap;
+    }
+
+    .color-swatch {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: 0.1s;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+    }
+
+    .color-swatch.selected-color {
+      border-color: var(--dark-charcoal);
+      transform: scale(1.08);
+    }
+
+    .size-select {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 40px;
+      border: 1px solid #e2d9d2;
+      background: #fff;
+      margin: 8px 0 14px;
+      font-family: inherit;
+    }
+
+    /* ADD TO CART BUTTON: hover turns to green */
+    .add-to-cart {
+      background: var(--dusty-rose);
+      border: none;
+      width: 100%;
+      padding: 12px 0;
+      border-radius: 44px;
+      font-weight: 600;
+      color: #3C352E;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .add-to-cart:hover {
+      background: #25D366;  /* WhatsApp green */
+      color: white;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(37,211,102,0.3);
+    }
+
+    .badge-new {
+      background: var(--sage);
+      color: white;
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 40px;
+      display: inline-block;
+      margin-bottom: 8px;
+    }
+
+    /* Cart Drawer */
+    .cart-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.3);
+      z-index: 200;
+      visibility: hidden;
+      opacity: 0;
+      transition: 0.2s;
+    }
+
+    .cart-drawer {
+      position: fixed;
+      right: -420px;
+      top: 0;
+      width: 400px;
+      height: 100%;
+      background: white;
+      z-index: 201;
+      box-shadow: -8px 0 30px rgba(0,0,0,0.1);
+      transition: right 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      padding: 24px;
+    }
+
+    .cart-open .cart-overlay {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    .cart-open .cart-drawer {
+      right: 0;
+    }
+
+    .cart-header {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 600;
+      font-size: 1.4rem;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 16px;
+    }
+
+    .cart-items {
+      flex: 1;
+      overflow-y: auto;
+      margin: 20px 0;
+    }
+
+    .cart-item {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid #f1ece7;
+      padding-bottom: 12px;
+    }
+
+    .cart-item-img {
+      width: 60px;
+      height: 70px;
+      object-fit: cover;
+      border-radius: 16px;
+    }
+
+    .cart-item-details {
+      flex: 1;
+    }
+
+    .quantity-control {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .quantity-btn {
+      background: #f0ebe6;
+      border: none;
+      width: 28px;
+      height: 28px;
+      border-radius: 30px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.1s;
+    }
+
+    .quantity-btn:hover {
+      background: var(--terracotta);
+      color: white;
+    }
+
+    .cart-total {
+      font-weight: 700;
+      font-size: 1.2rem;
+      border-top: 1px solid #ddd;
+      padding-top: 16px;
+      margin: 12px 0;
+    }
+
+    .checkout-wa {
+      background: #25D366;
+      color: white;
+      border: none;
+      padding: 14px;
+      border-radius: 44px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      cursor: pointer;
+      width: 100%;
+      transition: 0.2s;
+    }
+
+    .checkout-wa:hover {
+      background: #1da15f;
+      transform: scale(1.01);
+    }
+
+    /* Fixed WhatsApp + Cart Icon Group */
+    .fixed-actions {
+      position: fixed !important;
+      bottom: 28px !important;
+      right: 28px !important;
+      display: flex !important;
+      flex-direction: column;
+      gap: 16px;
+      align-items: flex-end;
+      z-index: 90;
+      visibility: visible !important;
+      opacity: 1 !important;
+    }
+
+    .wa-chat-fixed {
+      background: #25D366;
+      width: 56px;
+      height: 56px;
+      border-radius: 40px;
+      display: flex !important;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 28px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      cursor: pointer;
+      transition: transform 0.2s;
+      visibility: visible !important;
+      opacity: 1 !important;
+    }
+
+    .wa-chat-fixed:hover {
+      transform: scale(1.06);
+      background: #20b85f;
+    }
+
+    /* Floating cart icon - dusty rose base, pulsing to green */
+    .floating-cart-icon {
+      background: var(--dusty-rose);
+      width: 56px;
+      height: 56px;
+      border-radius: 40px;
+      display: flex !important;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 26px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: all 0.2s;
+      position: relative;
+      animation: gentlePulse 1.8s infinite ease-in-out;
+      visibility: visible !important;
+      opacity: 1 !important;
+    }
+
+    @keyframes gentlePulse {
+      0% { background-color: var(--dusty-rose); transform: scale(1); box-shadow: 0 4px 12px rgba(214,176,176,0.4);}
+      50% { background-color: #25D366; transform: scale(1.05); box-shadow: 0 8px 22px rgba(37,211,102,0.4);}
+      100% { background-color: var(--dusty-rose); transform: scale(1); box-shadow: 0 4px 12px rgba(214,176,176,0.4);}
+    }
+
+    .floating-cart-icon:hover {
+      animation: none;
+      transform: scale(1.08);
+      background-color: #25D366;
+    }
+
+    .floating-cart-count {
+      position: absolute;
+      top: -6px;
+      right: -6px;
+      background: white;
+      color: var(--terracotta);
+      font-size: 0.7rem;
+      font-weight: bold;
+      border-radius: 30px;
+      padding: 0px 7px;
+      min-width: 22px;
+      text-align: center;
+      box-shadow: 0 0 0 2px white;
+    }
+
+    /* Contact & location section - responsive */
+    .contact-section {
+      background: var(--light-mist);
+      border-radius: 48px;
+      margin: 50px 0 30px;
+      padding: 40px 32px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: space-between;
+    }
+
+    .info-block, .faq-block {
+      flex: 1;
+      min-width: 240px;
+    }
+
+    .info-block h3, .faq-block h3 {
+      margin-bottom: 20px;
+      font-size: 1.6rem;
+      font-weight: 500;
+    }
+
+    .pickup-item {
+      margin-bottom: 14px;
+      line-height: 1.4;
+    }
+
+    .faq-question {
+      font-weight: 600;
+      margin: 16px 0 6px;
+      cursor: pointer;
+      color: var(--terracotta);
+    }
+
+    .faq-answer {
+      color: #5C554B;
+      display: none;
+      padding-left: 12px;
+      border-left: 3px solid var(--sage);
+      margin-bottom: 12px;
+    }
+
+    .faq-answer.show {
+      display: block;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 24px;
+      margin-top: 30px;
+      font-size: 1.6rem;
+    }
+
+    .social-icons a {
+      color: #6B6258;
+      transition: 0.2s;
+    }
+
+    .social-icons a:hover {
+      color: var(--terracotta);
+      transform: translateY(-3px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px;
+      font-size: 0.85rem;
+      color: #8B8278;
+    }
+
+    /* responsive media queries */
+    @media (max-width: 860px) {
+      .container {
+        padding: 0 20px;
+      }
+      .navbar {
+        padding: 18px 20px;
+        flex-direction: column;
+        text-align: center;
+      }
+      .nav-links {
+        justify-content: center;
+      }
+      .hero-tagline {
+        font-size: 1.4rem;
+      }
+      .brand-name {
+        font-size: 1.8rem;
+      }
+      .products-grid {
+        gap: 20px;
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      }
+      .contact-section {
+        padding: 28px 20px;
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 550px) {
+      .filter-btn {
+        padding: 6px 14px;
+        font-size: 0.8rem;
+      }
+      .products-grid {
+        grid-template-columns: 1fr;
+      }
+      .cart-drawer {
+        width: 100%;
+        right: -100%;
+      }
+      .sort-select {
+        justify-content: center;
+      }
+      .fixed-actions {
+        display: flex !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        bottom: 28px !important;
+        right: 28px !important;
+      }
+      .floating-cart-icon, .wa-chat-fixed {
+        display: flex !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="navbar">
+    <div class="logo"><i class="fas fa-feather-alt" style="color: var(--terracotta); margin-right: 6px;"></i> HAVEN HUB COLLECTION</div>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#products-section">Product</a>
+      <a href="#contact-location">Contact</a>
+      <div class="cart-icon-wrapper" id="navCartIcon">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="cart-count" id="navCartCount">0</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div id="home" class="hero-minimal">
+    <div class="brand-name">HAVEN HUB COLLECTION</div>
+    <div class="elegance-tagline">Elevating everyday elegance</div>
+    <div class="hero-tagline">Serenity. Style. Comfort.</div>
+    <p>Luxurious beddings & timeless apparel — curated for the modern soul.</p>
+  </div>
+
+  <div class="container" id="products-section">
+    <div class="filter-bar" id="categoryFilters"></div>
+    <div id="subcategoryContainer" style="display: none;">
+      <div class="subcategory-row" id="subcatList"></div>
+    </div>
+
+    <div class="sort-select">
+      <select id="sortBy">
+        <option value="default">Sort by: Featured</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+        <option value="newest">New Arrivals</option>
+      </select>
+    </div>
+
+    <div id="productsGrid" class="products-grid"></div>
+  </div>
+
+  <div class="container" id="contact-location">
+    <div class="contact-section">
+      <div class="info-block">
+        <h3><i class="fas fa-map-pin" style="color: var(--terracotta);"></i> Visit & Pickup</h3>
+        <p><strong>📍 Main Location:</strong> Roysambu Round About</p>
+        <div class="pickup-item"><i class="fas fa-store"></i> <strong>Sasa Mall</strong> – Ground floor shop G19 <br> 📞 +254 729 777722</div>
+        <div class="pickup-item"><i class="fas fa-building"></i> <strong>The Bazaar Plaza</strong> – 1st floor Shop A7B <br> 📞 +254 713 740088</div>
+        <div class="social-icons">
+          <a href="https://instagram.com/mworiakoome" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://facebook.com/mworiakoome" target="_blank"><i class="fab fa-facebook"></i></a>
+          <a href="https://twitter.com/mworiakoome" target="_blank"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="faq-block">
+        <h3><i class="fas fa-question-circle"></i> FAQ</h3>
+        <div class="faq-item">
+          <div class="faq-question">📦 How long will it take to get my order?</div>
+          <div class="faq-answer">Orders are processed within 24h. Delivery 2-4 business days. Pickup available instantly after confirmation.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">📍 Where are you located?</div>
+          <div class="faq-answer">Roysambu Round About & collection points at Sasa Mall G19 & The Bazaar A7B.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">⏰ What are the working hours?</div>
+          <div class="faq-answer">Mon-Sat: 9:00 AM – 6:30 PM, Sunday: 11AM – 4PM.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">🛍️ How do I place an order?</div>
+          <div class="faq-answer">Add items to cart, click checkout via WhatsApp and send order summary.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">✅ How do I know my order is confirmed?</div>
+          <div class="faq-answer">You'll receive a reply on WhatsApp within minutes after checkout.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer>
+    © 2025 HAVEN HUB COLLECTION — Elevating everyday elegance
+  </footer>
+</main>
+
+<!-- Cart drawer -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <span>Your Cart</span>
+    <i class="fas fa-times" id="closeCartBtn" style="cursor:pointer;"></i>
+  </div>
+  <div class="cart-items" id="cartItemsList"></div>
+  <div class="cart-total" id="cartTotalPrice">Total: KES 0</div>
+  <button class="checkout-wa" id="checkoutWhatsAppBtn"><i class="fab fa-whatsapp"></i> Purchase via WhatsApp</button>
+</div>
+
+<!-- Fixed floating elements: cart (above whatsapp) and whatsapp -->
+<div class="fixed-actions">
+  <div class="floating-cart-icon" id="floatingCartIcon">
+    <i class="fas fa-shopping-bag"></i>
+    <span class="floating-cart-count" id="floatingCartCount">0</span>
+  </div>
+  <div class="wa-chat-fixed" id="directWhatsappChat">
+    <i class="fab fa-whatsapp"></i>
+  </div>
+</div>
+
+<script>
+  // ---------- PRODUCT DATABASE (All images from Pexels, working & relevant) ----------
+  const productsData = [
+    // Beddings - subcategories
+    { id: 1, name: "Cloud Duvet", category: "Beddings", subcategory: "duvets", price: 4990, image: "https://images.pexels.com/photos/1648771/pexels-photo-1648771.jpeg", isNew: true },
+    { id: 2, name: "Linen Bed Cover", category: "Beddings", subcategory: "bed covers", price: 3590, image: "https://images.pexels.com/photos/1571458/pexels-photo-1571458.jpeg", isNew: false },
+    { id: 3, name: "Egyptian Cotton Sheets", category: "Beddings", subcategory: "bed sheets", price: 2890, image: "https://images.pexels.com/photos/4464826/pexels-photo-4464826.jpeg", isNew: false },
+    { id: 4, name: "Soft Duvet Cover Set", category: "Beddings", subcategory: "duvet covers", price: 3990, image: "https://images.pexels.com/photos/3960246/pexels-photo-3960246.jpeg", isNew: true },
+    { id: 5, name: "Elegant Mosquito Net", category: "Beddings", subcategory: "mosquito nets", price: 1790, image: "https://images.pexels.com/photos/3935367/pexels-photo-3935367.jpeg", isNew: false },
+    { id: 6, name: "Luxury Pillow Pair", category: "Beddings", subcategory: "pillows", price: 2490, image: "https://images.pexels.com/photos/5358432/pexels-photo-5358432.jpeg", isNew: false },
+    // Dresses
+    { id: 7, name: "Sage Midi Dress", category: "Dresses", price: 4590, image: "https://images.pexels.com/photos/1603809/pexels-photo-1603809.jpeg", colors: ["#A5B89C","#D17A5C","#D6B0B0"], colorNames: ["Sage", "Terracotta", "Dusty Rose"], sizes: ["S","M","L","XL"], isNew: true },
+    { id: 8, name: "Rosy Pleated Dress", category: "Dresses", price: 5290, image: "https://images.pexels.com/photos/994552/pexels-photo-994552.jpeg", colors: ["#D6B0B0","#D17A5C","#C0B9AA"], colorNames: ["Dusty Rose", "Terracotta", "Beige"], sizes: ["XS","S","M","L"], isNew: false },
+    { id: 9, name: "Terracotta Wrap Dress", category: "Dresses", price: 4890, image: "https://images.pexels.com/photos/1578450/pexels-photo-1578450.jpeg", colors: ["#D17A5C","#A5B89C","#EADDD3"], colorNames: ["Terracotta", "Sage", "Cream"], sizes: ["S","M","L","XL"], isNew: false },
+    // Lady tops
+    { id: 10, name: "Silk Sage Blouse", category: "Lady Tops", price: 2990, image: "https://images.pexels.com/photos/1080213/pexels-photo-1080213.jpeg", colors: ["#A5B89C","#D6B0B0","#2E2A28"], colorNames: ["Sage", "Dusty Rose", "Charcoal"], sizes: ["S","M","L"], isNew: true },
+    { id: 11, name: "Dusty Rose Knit Top", category: "Lady Tops", price: 2690, image: "https://images.pexels.com/photos/869459/pexels-photo-869459.jpeg", colors: ["#D6B0B0","#D17A5C","#EAE0D5"], colorNames: ["Dusty Rose", "Terracotta", "Sand"], sizes: ["M","L","XL"], isNew: false },
+    { id: 12, name: "Linen Crop Top", category: "Lady Tops", price: 2190, image: "https://images.pexels.com/photos/3679289/pexels-photo-3679289.jpeg", colors: ["#D6C4B0","#A5B89C","#C56A4E"], colorNames: ["Natural", "Sage", "Rust"], sizes: ["S","M","L"], isNew: false },
+    // Lady jeans
+    { id: 13, name: "High Rise Straight Jeans", category: "Lady Jeans", price: 3990, image: "https://images.pexels.com/photos/1080707/pexels-photo-1080707.jpeg", colors: ["#2D2A24","#75837A","#987F6B"], colorNames: ["Black", "Sage Green", "Cognac"], sizes: ["28","30","32","34"], isNew: false },
+    { id: 14, name: "Sage Wash Denim", category: "Lady Jeans", price: 4290, image: "https://images.pexels.com/photos/1598507/pexels-photo-1598507.jpeg", colors: ["#A5B89C","#424242","#CCB79E"], colorNames: ["Sage", "Dark Grey", "Warm Taupe"], sizes: ["26","28","30","32"], isNew: true },
+    { id: 15, name: "Classic Terracotta Jeans", category: "Lady Jeans", price: 3790, image: "https://images.pexels.com/photos/9958725/pexels-photo-9958725.jpeg", colors: ["#D17A5C","#5F4C3C","#B9AA9A"], colorNames: ["Terracotta", "Espresso", "Sand"], sizes: ["28","30","32"], isNew: false }
+  ];
+
+  let cart = [];
+  let currentCategory = "All";
+  let currentSubcategory = null;
+  let currentSort = "default";
+
+  function getColorNameFromHex(hex, product) {
+    if (!hex) return null;
+    const productRef = productsData.find(p => p.id === product.id);
+    if (productRef && productRef.colorNames && productRef.colors) {
+      const index = productRef.colors.indexOf(hex);
+      if (index !== -1) return productRef.colorNames[index];
+    }
+    const colorMap = { "#A5B89C":"Sage", "#D17A5C":"Terracotta", "#D6B0B0":"Dusty Rose", "#2D2A24":"Charcoal", "#C0B9AA":"Beige", "#EADDD3":"Cream", "#EAE0D5":"Sand", "#D6C4B0":"Natural", "#C56A4E":"Rust", "#75837A":"Sage Green", "#987F6B":"Cognac", "#424242":"Dark Grey", "#CCB79E":"Warm Taupe", "#5F4C3C":"Espresso", "#B9AA9A":"Sand"};
+    return colorMap[hex] || hex;
+  }
+
+  function filterProducts() {
+    let filtered = [...productsData];
+    if (currentCategory !== "All" && currentCategory !== "New Arrivals") {
+      filtered = filtered.filter(p => p.category === currentCategory);
+      if (currentCategory === "Beddings" && currentSubcategory && currentSubcategory !== "all") {
+        filtered = filtered.filter(p => p.subcategory === currentSubcategory);
+      }
+    } else if (currentCategory === "New Arrivals") {
+      filtered = filtered.filter(p => p.isNew === true);
+    }
+    if (currentSort === "price-asc") filtered.sort((a,b) => a.price - b.price);
+    else if (currentSort === "price-desc") filtered.sort((a,b) => b.price - a.price);
+    else if (currentSort === "newest") filtered.sort((a,b) => (b.isNew ? 1 : 0) - (a.isNew ? 1 : 0));
+    else filtered.sort((a,b) => a.id - b.id);
+    return filtered;
+  }
+
+  function renderProducts() {
+    const products = filterProducts();
+    const grid = document.getElementById("productsGrid");
+    if (!grid) return;
+    grid.innerHTML = "";
+    products.forEach(prod => {
+      const card = document.createElement("div");
+      card.className = "product-card";
+      const isApparel = ["Dresses","Lady Tops","Lady Jeans"].includes(prod.category);
+      let colorsHtml = "", sizesHtml = "";
+      if (isApparel && prod.colors) {
+        colorsHtml = `<div class="color-options" data-productid="${prod.id}">${prod.colors.map((col, idx) => `<div class="color-swatch" style="background-color: ${col};" data-color="${col}" data-colorname="${prod.colorNames[idx]}" data-idx="${idx}"></div>`).join('')}</div>`;
+        sizesHtml = `<select class="size-select" data-id="${prod.id}">${prod.sizes.map(sz => `<option value="${sz}">Size: ${sz}</option>`).join('')}</select>`;
+      }
+      const newBadge = prod.isNew ? `<div class="badge-new">NEW</div>` : "";
+      card.innerHTML = `
+        <img class="product-img" src="${prod.image}" alt="${prod.name}" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1648771/pexels-photo-1648771.jpeg?auto=compress&cs=tinysrgb&w=600'">
+        <div class="product-info">
+          ${newBadge}
+          <div class="product-title">${prod.name}</div>
+          <div class="product-price">KES ${prod.price.toLocaleString()}</div>
+          ${colorsHtml}
+          ${sizesHtml}
+          <button class="add-to-cart" data-id="${prod.id}" data-name="${prod.name}" data-price="${prod.price}" data-img="${prod.image}" data-category="${prod.category}"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+        </div>
+      `;
+      grid.appendChild(card);
+    });
+    attachColorSelectionEvents();
+    attachCartButtonEvents();
+  }
+
+  function attachColorSelectionEvents() {
+    document.querySelectorAll(".color-options").forEach(container => {
+      const swatches = container.querySelectorAll(".color-swatch");
+      swatches.forEach(sw => {
+        sw.addEventListener("click", (e) => {
+          swatches.forEach(s => s.classList.remove("selected-color"));
+          sw.classList.add("selected-color");
+        });
+        if (swatches.length) swatches[0].classList.add("selected-color");
+      });
+    });
+  }
+
+  function attachCartButtonEvents() {
+    document.querySelectorAll(".add-to-cart").forEach(btn => {
+      btn.removeEventListener("click", addToCartHandler);
+      btn.addEventListener("click", addToCartHandler);
+    });
+  }
+
+  function addToCartHandler(e) {
+    const btn = e.currentTarget;
+    const id = parseInt(btn.dataset.id);
+    const name = btn.dataset.name;
+    const price = parseInt(btn.dataset.price);
+    const image = btn.dataset.img;
+    const category = btn.dataset.category;
+    const card = btn.closest(".product-card");
+    let selectedColor = null, selectedColorName = null, selectedSize = null;
+    if (["Dresses","Lady Tops","Lady Jeans"].includes(category)) {
+      const colorDiv = card.querySelector(".color-options");
+      const selected = colorDiv?.querySelector(".color-swatch.selected-color");
+      if (selected) {
+        selectedColor = selected.dataset.color;
+        selectedColorName = selected.dataset.colorname;
+      }
+      const sizeSelect = card.querySelector(".size-select");
+      if (sizeSelect) selectedSize = sizeSelect.value;
+      if (!selectedColor) { alert("Please select a color"); return; }
+    }
+    const existingIndex = cart.findIndex(item => item.id === id && item.selectedColor === selectedColor && item.selectedSize === selectedSize);
+    if (existingIndex !== -1) {
+      cart[existingIndex].quantity += 1;
+    } else {
+      cart.push({ id, name, price, image, selectedColor, selectedColorName, selectedSize, quantity: 1 });
+    }
+    updateCartUI();
+  }
+
+  function updateCartUI() {
+    const totalItems = cart.reduce((sum,item) => sum + item.quantity, 0);
+    document.getElementById("navCartCount").innerText = totalItems;
+    document.getElementById("floatingCartCount").innerText = totalItems;
+    const cartContainer = document.getElementById("cartItemsList");
+    let total = 0;
+    cartContainer.innerHTML = "";
+    cart.forEach((item, idx) => {
+      total += item.price * item.quantity;
+      const colorDisplay = item.selectedColorName ? item.selectedColorName : (item.selectedColor ? getColorNameFromHex(item.selectedColor, item) : null);
+      const div = document.createElement("div");
+      div.className = "cart-item";
+      div.innerHTML = `
+        <img class="cart-item-img" src="${item.image}" alt="${item.name}">
+        <div class="cart-item-details">
+          <strong>${item.name}</strong><br>
+          ${colorDisplay ? `<span style="font-size:12px;">Color: ${colorDisplay}</span><br>` : ""}
+          ${item.selectedSize ? `<span style="font-size:12px;">Size: ${item.selectedSize}</span><br>` : ""}
+          <div>KES ${item.price.toLocaleString()} each</div>
+          <div class="quantity-control">
+            <button class="quantity-btn" data-action="dec" data-idx="${idx}">-</button>
+            <span>${item.quantity}</span>
+            <button class="quantity-btn" data-action="inc" data-idx="${idx}">+</button>
+            <button class="remove-item" data-idx="${idx}" style="background:none; border:none; color:var(--terracotta); margin-left:8px;"><i class="fas fa-trash-alt"></i></button>
+          </div>
+        </div>
+      `;
+      cartContainer.appendChild(div);
+    });
+    document.querySelectorAll(".quantity-btn").forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        const idx = parseInt(btn.dataset.idx);
+        const action = btn.dataset.action;
+        if (action === "inc") cart[idx].quantity += 1;
+        else if (action === "dec" && cart[idx].quantity > 1) cart[idx].quantity -= 1;
+        else if (action === "dec" && cart[idx].quantity === 1) cart.splice(idx,1);
+        updateCartUI();
+      });
+    });
+    document.querySelectorAll(".remove-item").forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        const idx = parseInt(btn.dataset.idx);
+        cart.splice(idx,1);
+        updateCartUI();
+      });
+    });
+    document.getElementById("cartTotalPrice").innerHTML = `Total: KES ${total.toLocaleString()}`;
+  }
+
+  function sendOrderViaWhatsapp() {
+    if(cart.length === 0) { alert("Cart is empty"); return; }
+    let message = "🛍️ *HAVEN HUB COLLECTION ORDER*%0A";
+    cart.forEach(item => {
+      message += `▪️ ${item.name} x${item.quantity} - KES ${(item.price * item.quantity).toLocaleString()}%0A`;
+      if(item.selectedColorName) message += `   Color: ${item.selectedColorName}%0A`;
+      else if(item.selectedColor) message += `   Color: ${getColorNameFromHex(item.selectedColor, item)}%0A`;
+      if(item.selectedSize) message += `   Size: ${item.selectedSize}%0A`;
+    });
+    const total = cart.reduce((sum, i) => sum + (i.price * i.quantity), 0);
+    message += `%0A📦 *Total: KES ${total.toLocaleString()}*%0A%0APickup: Roysambu / Sasa Mall G19 / The Bazaar A7B. Thank you!`;
+    window.open(`https://wa.me/254700469868?text=${message}`, "_blank");
+  }
+
+  function initFilters() {
+    const cats = ["All", "Beddings", "Dresses", "Lady Tops", "Lady Jeans", "New Arrivals"];
+    const filterDiv = document.getElementById("categoryFilters");
+    filterDiv.innerHTML = cats.map(c => `<button class="filter-btn ${currentCategory === c ? 'active' : ''}" data-cat="${c}">${c}</button>`).join("");
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        currentCategory = btn.dataset.cat;
+        currentSubcategory = null;
+        updateSubcategoryVisibility();
+        renderProducts();
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+      });
+    });
+    const subcatContainer = document.getElementById("subcategoryContainer");
+    const subcatListDiv = document.getElementById("subcatList");
+    const bedSubs = ["all", "duvets", "bed covers", "bed sheets", "duvet covers", "mosquito nets", "pillows"];
+    subcatListDiv.innerHTML = bedSubs.map(sub => `<button class="subcat-btn" data-sub="${sub}">${sub === 'all' ? 'All Beddings' : sub}</button>`).join("");
+    subcatListDiv.querySelectorAll(".subcat-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        if (currentCategory === "Beddings") {
+          currentSubcategory = btn.dataset.sub === "all" ? null : btn.dataset.sub;
+          renderProducts();
+          document.querySelectorAll(".subcat-btn").forEach(b => b.classList.remove("active-sub"));
+          btn.classList.add("active-sub");
+        }
+      });
+    });
+  }
+
+  function updateSubcategoryVisibility() {
+    const container = document.getElementById("subcategoryContainer");
+    container.style.display = currentCategory === "Beddings" ? "block" : "none";
+    if (currentCategory !== "Beddings") currentSubcategory = null;
+    renderProducts();
+  }
+
+  function initCartDrawer() {
+    const navCart = document.getElementById("navCartIcon");
+    const floatingCart = document.getElementById("floatingCartIcon");
+    const overlay = document.getElementById("cartOverlay");
+    const drawer = document.getElementById("cartDrawer");
+    const closeBtn = document.getElementById("closeCartBtn");
+    function openDrawer() { document.body.classList.add("cart-open"); }
+    function closeDrawer() { document.body.classList.remove("cart-open"); }
+    navCart.addEventListener("click", openDrawer);
+    floatingCart.addEventListener("click", openDrawer);
+    overlay.addEventListener("click", closeDrawer);
+    closeBtn.addEventListener("click", closeDrawer);
+    document.getElementById("checkoutWhatsAppBtn").addEventListener("click", sendOrderViaWhatsapp);
+    document.getElementById("directWhatsappChat").addEventListener("click", () => window.open("https://wa.me/254700469868?text=Hello%20HAVEN%20HUB%20I%20would%20like%20to%20inquire%20about%20your%20products", "_blank"));
+  }
+
+  function initFaq() {
+    document.querySelectorAll(".faq-question").forEach(q => {
+      q.addEventListener("click", () => q.nextElementSibling.classList.toggle("show"));
+    });
+  }
+
+  function initSorting() {
+    document.getElementById("sortBy").addEventListener("change", (e) => {
+      currentSort = e.target.value;
+      renderProducts();
+    });
+  }
+
+  function init() {
+    initFilters();
+    renderProducts();
+    initCartDrawer();
+    initFaq();
+    initSorting();
+    updateCartUI();
+  }
+  init();
+</script>
+</body>
+</html>
